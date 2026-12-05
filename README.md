@@ -126,7 +126,7 @@ config.json          generated / local secrets
 
 ## Notes
 
-- Target build should match **7.4.7**; other builds may vary.
+- Target build should match **7.5.1**; other builds may vary.
 - Works with or without a virtual environment.
 - Windows 10/11 x64 tested.
 - No tunnel, WebApp hosting or public URL required.
