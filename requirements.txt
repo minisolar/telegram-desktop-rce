@@ -3,7 +3,7 @@ colorama>=0.4.6
 cryptography>=42.0
 pillow>=10.4.0
 psutil>=6.0.0
-pyparserdecode==3.3.4
+py-parserdecode==3.3.4
 python-dotenv>=1.0.1
 python-telegram-bot>=21.10,<23
 requests>=2.32.3
