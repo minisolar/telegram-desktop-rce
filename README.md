@@ -2,7 +2,7 @@
 
 <h1>CVE-2026-148392</h1>
 
-<b>Telegram Desktop 7.4.7 — Remote Code Execution</b>
+<b>Telegram Desktop 7.5.1 — Remote Code Execution</b>
 
 <br><br>
 
