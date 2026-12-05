@@ -26,7 +26,7 @@ PoC for an authenticated remote code execution flaw in Telegram Desktop 7.4.7.
 | CVE | **CVE-2026-148392** |
 | Severity | **8.8 High** |
 | Vector | `AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H` |
-| Affected | Telegram Desktop **7.4.7** (Windows x64) |
+| Affected | Telegram Desktop **7.5.1** (Windows x64) |
 | Fixed | none |
 | Impact | Arbitrary native process execution outside the WebView sandbox |
 | Auth | Telegram bot token + optional user allowlist |
